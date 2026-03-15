@@ -1,0 +1,74 @@
+{
+    "alice.intern@novabyte.com": {
+        "id": "4cf1d782-a598-4e96-b1f4-51d62974888a",
+        "name": "Alice Intern",
+        "email": "alice.intern@novabyte.com",
+        "password": "password123",
+        "role": "Backend",
+        "level": "Intern",
+        "github": "alice-codes"
+    },
+    "svthakur@novabyte.com": {
+        "id": "f5415b18-1ce2-4ef1-80fa-023dd133d1b5",
+        "name": "Saket Thakur",
+        "email": "svthakur@novabyte.com",
+        "password": "saket567",
+        "role": "Backend",
+        "level": "Intern",
+        "github": "saketthakur06"
+    },
+    "tester@novabyte.com": {
+        "id": "7e140e15-a72b-4269-8477-b9331cb9ccda",
+        "name": "Tester",
+        "email": "tester@novabyte.com",
+        "password": "password",
+        "role": "Backend",
+        "level": "Intern",
+        "github": "tester"
+    },
+    "engineer@novabyte.com": {
+        "id": "f1e6023e-00b3-4026-8957-ee7cac405cab",
+        "name": "engineer",
+        "email": "engineer@novabyte.com",
+        "password": "password",
+        "role": "Backend",
+        "level": "Intern",
+        "github": "engineer"
+    },
+    "akeer@novabyte.com": {
+        "id": "1423f3ce-3c50-4f1a-8300-f13a4e1bec60",
+        "name": "Anushree Keer",
+        "email": "akeer@novabyte.com",
+        "password": "anushree567",
+        "role": "Frontend",
+        "level": "Mid",
+        "github": "anushreekeer"
+    },
+    "user1@novabyte.com": {
+        "id": "a1c4ebd4-9754-4e43-a08a-166d6b67b6e4",
+        "name": "User One",
+        "email": "user1@novabyte.com",
+        "password": "password123",
+        "role": "Backend",
+        "level": "Intern",
+        "github": "user1"
+    },
+    "user2@novabyte.com": {
+        "id": "adf7c2fe-e485-4acc-a866-158d3b2eb028",
+        "name": "User Two",
+        "email": "user2@novabyte.com",
+        "password": "password123",
+        "role": "Frontend",
+        "level": "Intern",
+        "github": "user2"
+    },
+    "test@example.com": {
+        "id": "d2e7ed99-f398-4b7b-881a-5d248648ebdf",
+        "name": "Test User",
+        "email": "test@example.com",
+        "password": "password123",
+        "role": "Backend",
+        "level": "Intern",
+        "github": "testuser"
+    }
+}
