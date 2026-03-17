@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Onboarding System</title>
+
+    <!-- EmailJS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 100px;
+            background-color: #f5f5f5;
+        }
+
+        button {
+            padding: 15px 25px;
+            font-size: 16px;
+            background-color: purple;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #5a0dad;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>AI Onboarding System</h1>
+    <p>Click below to complete onboarding</p>
+
+    <button onclick="sendEmail()">Complete Onboarding</button>
+
+    <script>
+        // ✅ Initialize EmailJS AFTER page loads
+        window.onload = function () {
+            emailjs.init("mVcb0oPVgvtKJ0tS3");
+        };
+
+        function sendEmail() {
+            emailjs.send(
+                "service_5w47zyu",
+                "template_mrzrbmm",
+                {
+                    employee_name: "Riya Sharma",
+                    role: "Backend Intern",
+                    team: "API Team",
+                    date: new Date().toLocaleDateString(),
+                    total_tasks: "7",
+                    completed_tasks: "7",
+                    task_status: "Completed"
+                }
+            )
+                .then(function (response) {
+                    alert("Email sent to HR successfully!");
+                    console.log("SUCCESS", response);
+                })
+                .catch(function (error) {
+                    alert("Failed to send email!");
+                    console.log("ERROR", error);
+                });
+        }
+    </script>
+
+</body>
+
+</html>
